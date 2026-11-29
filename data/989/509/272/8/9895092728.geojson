@@ -9,7 +9,19 @@
     "geom:bbox":"-3.20711,5.46779,-3.20711,5.46779",
     "geom:latitude":5.46779,
     "geom:longitude":-3.20711,
+    "gn:admin1_code":"94",
+    "gn:asciiname":"Aboisso",
+    "gn:country_code":"CI",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":2293507,
+    "gn:latitude":5.46779,
+    "gn:longitude":-3.20711,
+    "gn:modification_date":"2023-12-21",
+    "gn:name":"Aboisso",
     "gn:population":59225,
+    "gn:timezone":"Africa/Abidjan",
     "iso:country":"CI",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108784985 (Sud-Comoe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2293507: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2293507"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895092728,
-    "wof:lastmodified":1795747119,
+    "wof:lastmodified":1795932418,
     "wof:name":"Aboisso",
     "wof:parent_id":1108784985,
     "wof:placetype":"locality",
