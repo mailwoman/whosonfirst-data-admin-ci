@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.14411,7.17947,-8.10411,7.21947",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860783463834: \"f729dee8-87ce-44ea-82a7-bd53bd6b780f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2290959
+        "gn:id":2290959,
+        "ovtr:id":"f729dee8-87ce-44ea-82a7-bd53bd6b780f"
     },
     "wof:country":"CI",
     "wof:geomhash":"72ea6003819773c00904465cdf810589",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293525233,
-    "wof:lastmodified":1566642889,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bouagleu I",
     "wof:parent_id":1108785021,
     "wof:placetype":"locality",

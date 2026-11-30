@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.4943,9.17689,-4.4543,9.21689",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8816827525884: \"e26a7895-4851-4708-bbd6-62c50634c49f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2283450
+        "gn:id":2283450,
+        "ovtr:id":"e26a7895-4851-4708-bbd6-62c50634c49f"
     },
     "wof:country":"CI",
     "wof:geomhash":"5bf1047aac752042ba087175c9f21b1a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310036527,
-    "wof:lastmodified":1566643442,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pougala",
     "wof:parent_id":1108785035,
     "wof:placetype":"locality",

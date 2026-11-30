@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.83965,6.65699,-6.79965,6.69699",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279866807627: \"aec45982-459f-4298-b6d1-e2509bac16d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2291922
+        "gn:id":2291922,
+        "ovtr:id":"aec45982-459f-4298-b6d1-e2509bac16d2"
     },
     "wof:country":"CI",
     "wof:geomhash":"58e8a92d188bff2fe4f096ea4225ff62",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260014231,
-    "wof:lastmodified":1566643320,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bediegbeu",
     "wof:parent_id":1108785023,
     "wof:placetype":"locality",

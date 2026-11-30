@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.69593,5.33123,-5.65593,5.37123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8932753934969: \"a0af9cbf-9c5d-45e2-b9aa-049548bdc1c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2282985
+        "gn:id":2282985,
+        "ovtr:id":"a0af9cbf-9c5d-45e2-b9aa-049548bdc1c3"
     },
     "wof:country":"CI",
     "wof:geomhash":"043ca00dabeb5af0167e1733630efba4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343497017,
-    "wof:lastmodified":1566642779,
+    "wof:lastmodified":1796066469,
     "wof:name":"Okromodou",
     "wof:parent_id":1108784977,
     "wof:placetype":"locality",

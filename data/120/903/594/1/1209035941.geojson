@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.47,9.71333,-3.43,9.75333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8035991696687: \"81651ad9-aa54-46ec-b3cc-66818016058d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2287962
+        "gn:id":2287962,
+        "ovtr:id":"81651ad9-aa54-46ec-b3cc-66818016058d"
     },
     "wof:country":"CI",
     "wof:geomhash":"8c0ae31a174808a97b584323e0775ec4",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209035941,
-    "wof:lastmodified":1566643221,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guidire",
     "wof:parent_id":85632449,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.71796,7.78487,-5.67796,7.82487",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583913341163: \"4ac70092-cd63-4b28-b2f3-e8e544de4dde\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2285692
+        "gn:id":2285692,
+        "ovtr:id":"4ac70092-cd63-4b28-b2f3-e8e544de4dde"
     },
     "wof:country":"CI",
     "wof:geomhash":"3a55eda68a5bf33edb57d968f8470eca",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309936897,
-    "wof:lastmodified":1566643537,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kouarabo",
     "wof:parent_id":1108785039,
     "wof:placetype":"locality",

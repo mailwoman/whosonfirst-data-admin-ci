@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.42565,9.39382,-5.38565,9.43382",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8527447780769: \"5a90ed87-634c-443e-b161-80ade3bac44b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2281122
+        "gn:id":2281122,
+        "ovtr:id":"5a90ed87-634c-443e-b161-80ade3bac44b"
     },
     "wof:country":"CI",
     "wof:geomhash":"d6fd9fb954e69a71a1b28460b73501a2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326863845,
-    "wof:lastmodified":1566642604,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tabokaha",
     "wof:parent_id":1108785029,
     "wof:placetype":"locality",

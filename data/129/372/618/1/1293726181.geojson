@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.4719,9.13602,-7.4319,9.17602",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827918894799: \"70f59d7b-f64c-47be-b089-c322f061ea00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2288223
+        "gn:id":2288223,
+        "ovtr:id":"70f59d7b-f64c-47be-b089-c322f061ea00"
     },
     "wof:country":"CI",
     "wof:geomhash":"515d52b5dc5dd80c55897080a356741c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293726181,
-    "wof:lastmodified":1566642994,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gouendiedougou",
     "wof:parent_id":1108784989,
     "wof:placetype":"locality",

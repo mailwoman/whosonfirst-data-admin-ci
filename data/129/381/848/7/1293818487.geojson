@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.32617,6.05914,-6.28617,6.09914",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8435025207311: \"13f15807-0a7e-45f0-a893-2d5aa3ef7093\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2291294
+        "gn:id":2291294,
+        "ovtr:id":"13f15807-0a7e-45f0-a893-2d5aa3ef7093"
     },
     "wof:country":"CI",
     "wof:geomhash":"6435c414be1d3cff720091168afee3e0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293818487,
-    "wof:lastmodified":1566642989,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bogouayo",
     "wof:parent_id":1108784995,
     "wof:placetype":"locality",

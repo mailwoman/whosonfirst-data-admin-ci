@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.11635,6.71516,-7.07635,6.75516",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8830114189313: \"694d0893-1e7c-4935-a1f7-7727c810dc0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7848490
+        "gn:id":7848490,
+        "ovtr:id":"694d0893-1e7c-4935-a1f7-7727c810dc0f"
     },
     "wof:country":"CI",
     "wof:geomhash":"3334df3dcc75b33cb4ea8108210fc4f1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309941759,
-    "wof:lastmodified":1566643545,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ponan Ouinlo",
     "wof:parent_id":1108785019,
     "wof:placetype":"locality",

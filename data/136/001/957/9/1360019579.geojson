@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.53734,9.23353,-5.49734,9.27353",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8393457031232: \"fec67b1e-f782-49df-a1ad-2b9dc66a1fbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2282560
+        "gn:id":2282560,
+        "ovtr:id":"fec67b1e-f782-49df-a1ad-2b9dc66a1fbf"
     },
     "wof:country":"CI",
     "wof:geomhash":"e63953ff2b8b05bd74057c386171ded4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360019579,
-    "wof:lastmodified":1566643487,
+    "wof:lastmodified":1796066469,
     "wof:name":"Penafigeaha",
     "wof:parent_id":1108785029,
     "wof:placetype":"locality",

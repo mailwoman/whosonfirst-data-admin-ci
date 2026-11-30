@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.57119,7.4171,-7.53119,7.4571",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8848265675717: \"dc842b7f-2296-4d28-a209-937d06e3b6e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2288500
+        "gn:id":2288500,
+        "ovtr:id":"dc842b7f-2296-4d28-a209-937d06e3b6e7"
     },
     "wof:country":"CI",
     "wof:geomhash":"555a00b8529447c5abfc6df01cf538af",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259910975,
-    "wof:lastmodified":1566643723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glongouen",
     "wof:parent_id":1108785021,
     "wof:placetype":"locality",

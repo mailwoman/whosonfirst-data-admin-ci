@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.44399,6.57205,-5.40399,6.61205",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8006378715695: \"f3aa93a6-7f3a-41e9-a69e-5e26a41c5ba3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2286069
+        "gn:id":2286069,
+        "ovtr:id":"f3aa93a6-7f3a-41e9-a69e-5e26a41c5ba3"
     },
     "wof:country":"CI",
     "wof:geomhash":"006dc0c73bd8c1b320407f1185cb3056",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343992767,
-    "wof:lastmodified":1566642746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kouamefra",
     "wof:parent_id":1108784995,
     "wof:placetype":"locality",

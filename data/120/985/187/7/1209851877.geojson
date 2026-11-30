@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.67,5.98,-6.63,6.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8017570157980: \"d7fe73d3-f2a6-4efa-a5cf-3d351719dec5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2283499
+        "gn:id":2283499,
+        "ovtr:id":"d7fe73d3-f2a6-4efa-a5cf-3d351719dec5"
     },
     "wof:country":"CI",
     "wof:geomhash":"82d3c847185c1565e82fde7bf12efe96",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209851877,
-    "wof:lastmodified":1566643185,
+    "wof:lastmodified":1796066469,
     "wof:name":"Niapuyo",
     "wof:parent_id":1108784981,
     "wof:placetype":"locality",

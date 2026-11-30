@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.63896,6.60619,-5.59896,6.64619",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8044711211199: \"04ce0732-3761-401b-8e0a-8d9ec80e81eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2291893
+        "gn:id":2291893,
+        "ovtr:id":"04ce0732-3761-401b-8e0a-8d9ec80e81eb"
     },
     "wof:country":"CI",
     "wof:geomhash":"ddffb9193d1bb636c0c14b5cc00ae3e9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327462415,
-    "wof:lastmodified":1566642658,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beirita",
     "wof:parent_id":1108785025,
     "wof:placetype":"locality",

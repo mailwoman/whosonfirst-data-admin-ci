@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.09073,6.16409,-6.05073,6.20409",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8692490262726: \"94bb4f08-1233-4b91-995b-1e4c195faa10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2284388
+        "gn:id":2284388,
+        "ovtr:id":"94bb4f08-1233-4b91-995b-1e4c195faa10"
     },
     "wof:country":"CI",
     "wof:geomhash":"790a5fc4c3615e2208c21e48eba91229",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276911671,
-    "wof:lastmodified":1566643116,
+    "wof:lastmodified":1796066469,
     "wof:name":"Menekie",
     "wof:parent_id":1108784995,
     "wof:placetype":"locality",

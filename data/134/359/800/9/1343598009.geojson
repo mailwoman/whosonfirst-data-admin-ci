@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.75593,7.17248,-7.71593,7.21248",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8209910489220: \"689df28d-dd96-446c-a13f-fd4b3d5ef71a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2280080
+        "gn:id":2280080,
+        "ovtr:id":"689df28d-dd96-446c-a13f-fd4b3d5ef71a"
     },
     "wof:country":"CI",
     "wof:geomhash":"e81646dd4f0e11921149b65a80e136ef",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343598009,
-    "wof:lastmodified":1566642798,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tyapleu",
     "wof:parent_id":1108785021,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.81282,5.33229,-3.77282,5.37229",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8023703461352: \"f5ab88f7-6287-4ea1-b086-f8f26ed6800d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2284478
+        "gn:id":2284478,
+        "ovtr:id":"f5ab88f7-6287-4ea1-b086-f8f26ed6800d"
     },
     "wof:country":"CI",
     "wof:geomhash":"bc3615e49dcd36c3c1740134f32cb18a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309740977,
-    "wof:lastmodified":1566643552,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mbato-Bouake",
     "wof:parent_id":1108784991,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.24669,5.37974,-4.20669,5.41974",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8812581780683: \"3ce6ae7c-5373-4471-bb58-726e41398fb2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8031422
+        "gn:id":8031422,
+        "ovtr:id":"3ce6ae7c-5373-4471-bb58-726e41398fb2"
     },
     "wof:country":"CI",
     "wof:geomhash":"057e846d1cf2056153962b7e31ab93b0",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1226472767,
-    "wof:lastmodified":1566643893,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koroukro",
     "wof:parent_id":1108784991,
     "wof:placetype":"locality",

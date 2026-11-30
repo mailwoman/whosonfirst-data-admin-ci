@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.59214,8.89949,-5.55214,8.93949",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8779903855756: \"d553ca3a-b29e-4d44-94e3-17581c44a8b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2285523
+        "gn:id":2285523,
+        "ovtr:id":"d553ca3a-b29e-4d44-94e3-17581c44a8b9"
     },
     "wof:country":"CI",
     "wof:geomhash":"4ad67144f3efc8b496e346634c9fb3db",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260015955,
-    "wof:lastmodified":1566643317,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyebekana",
     "wof:parent_id":1108785029,
     "wof:placetype":"locality",

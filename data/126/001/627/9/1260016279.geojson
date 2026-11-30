@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.06145,7.88344,-4.02145,7.92344",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8528798415218: \"f1482052-986d-4f9d-affc-86cce1e8df0e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2287568
+        "gn:id":2287568,
+        "ovtr:id":"f1482052-986d-4f9d-affc-86cce1e8df0e"
     },
     "wof:country":"CI",
     "wof:geomhash":"43323cecef0a055585b5c6fc93e446d7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260016279,
-    "wof:lastmodified":1566643320,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamelenso",
     "wof:parent_id":1108785003,
     "wof:placetype":"locality",

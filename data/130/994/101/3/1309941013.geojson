@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.72028,7.5075,-7.68028,7.5475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8352801368484: \"1b8e2451-02ab-4cc1-950a-03fd0b318e62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2288182
+        "gn:id":2288182,
+        "ovtr:id":"1b8e2451-02ab-4cc1-950a-03fd0b318e62"
     },
     "wof:country":"CI",
     "wof:geomhash":"ad0da9765011f31263507f4bcb157533",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309941013,
-    "wof:lastmodified":1566643546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goulelepleu",
     "wof:parent_id":1108785021,
     "wof:placetype":"locality",

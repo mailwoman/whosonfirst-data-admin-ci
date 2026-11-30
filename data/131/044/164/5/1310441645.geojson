@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.3769,6.73545,-8.3369,6.77545",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8913583931263: \"e10fbcee-8f99-4412-9f13-809d8d3fbd15\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2288781
+        "gn:id":2288781,
+        "ovtr:id":"e10fbcee-8f99-4412-9f13-809d8d3fbd15"
     },
     "wof:country":"CI",
     "wof:geomhash":"c16f9406374ab503ae317825362e3580",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1310441645,
-    "wof:lastmodified":1566643424,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ganhouye",
     "wof:parent_id":-4,
     "wof:placetype":"locality",

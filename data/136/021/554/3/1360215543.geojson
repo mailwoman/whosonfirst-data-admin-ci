@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.72267,7.8246,-6.68267,7.8646",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506840949163: \"6d48a743-de93-43f2-b566-79c9d91d7a3a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2291338
+        "gn:id":2291338,
+        "ovtr:id":"6d48a743-de93-43f2-b566-79c9d91d7a3a"
     },
     "wof:country":"CI",
     "wof:geomhash":"75e270bc3a7ddc45d915ab23ffcfd4ca",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360215543,
-    "wof:lastmodified":1566643506,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bofraka",
     "wof:parent_id":1108785047,
     "wof:placetype":"locality",

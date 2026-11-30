@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.825,7.89389,-5.785,7.93389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8646755831301: \"b5fe1a7e-38c7-41eb-840a-19a68256d64d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2289729
+        "gn:id":2289729,
+        "ovtr:id":"b5fe1a7e-38c7-41eb-840a-19a68256d64d"
     },
     "wof:country":"CI",
     "wof:geomhash":"05cbf1cb8eb8894a0f49b12662c7a4fd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293135581,
-    "wof:lastmodified":1566642925,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dorodepla",
     "wof:parent_id":1108785045,
     "wof:placetype":"locality",

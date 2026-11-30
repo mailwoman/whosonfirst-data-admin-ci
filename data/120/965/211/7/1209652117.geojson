@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.99304,6.0896,-4.95304,6.1296",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001800628734: \"11690c6c-125d-42ca-818b-12364522417b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2292822
+        "gn:id":2292822,
+        "ovtr:id":"11690c6c-125d-42ca-818b-12364522417b"
     },
     "wof:country":"CI",
     "wof:geomhash":"309270f2696e53e45a730a26b791cf00",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209652117,
-    "wof:lastmodified":1566643146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahouati",
     "wof:parent_id":85632449,
     "wof:placetype":"locality",

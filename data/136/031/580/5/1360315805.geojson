@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.42944,5.1911,-5.38944,5.2311",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8048190626549: \"24ea3221-9ae0-4787-b26b-95944beb817c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2285581
+        "gn:id":2285581,
+        "ovtr:id":"24ea3221-9ae0-4787-b26b-95944beb817c"
     },
     "wof:country":"CI",
     "wof:geomhash":"9e311b11d659cfa0c73d9b42dd2b078f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360315805,
-    "wof:lastmodified":1566643478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krokroum",
     "wof:parent_id":1108785011,
     "wof:placetype":"locality",

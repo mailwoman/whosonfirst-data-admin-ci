@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.01848,6.44392,-5.97848,6.48392",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8353058854590: \"1948f997-5868-41a6-aeae-610b153e0879\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2284061
+        "gn:id":2284061,
+        "ovtr:id":"1948f997-5868-41a6-aeae-610b153e0879"
     },
     "wof:country":"CI",
     "wof:geomhash":"fb7f6de5b334b6f5d1c5c855a5fa9828",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226476713,
-    "wof:lastmodified":1566643892,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nekede",
     "wof:parent_id":1108784995,
     "wof:placetype":"locality",

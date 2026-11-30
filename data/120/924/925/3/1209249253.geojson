@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.15158,5.32105,-4.11158,5.36105",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8369154266685: \"b6a6385d-7898-48b8-b2bd-ae5173ed313f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2293419
+        "gn:id":2293419,
+        "ovtr:id":"b6a6385d-7898-48b8-b2bd-ae5173ed313f"
     },
     "wof:country":"CI",
     "wof:geomhash":"2a2e260fa651de562a6e24dbf49300db",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209249253,
-    "wof:lastmodified":1566643177,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adiapo-Doume",
     "wof:parent_id":85632449,
     "wof:placetype":"locality",

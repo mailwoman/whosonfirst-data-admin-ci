@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.02767,7.21311,-4.98767,7.25311",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827219150344: \"4f576a4e-ed7f-486b-8142-ada4a2fa90d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":2290186,
+        "ovtr:id":"4f576a4e-ed7f-486b-8142-ada4a2fa90d8",
         "wk:page":"Diangokro"
     },
     "wof:country":"CI",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243488779,
-    "wof:lastmodified":1566643638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Diangokro",
     "wof:parent_id":1108785001,
     "wof:placetype":"locality",

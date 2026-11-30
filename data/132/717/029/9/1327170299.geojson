@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.24531,9.50587,-5.20531,9.54587",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8390097504607: \"c4a5db8e-4481-4fd3-b850-f5ca2d69876a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2288950
+        "gn:id":2288950,
+        "ovtr:id":"c4a5db8e-4481-4fd3-b850-f5ca2d69876a"
     },
     "wof:country":"CI",
     "wof:geomhash":"48b08252a8df6ecc7e56fdd387ab0d6c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327170299,
-    "wof:lastmodified":1566642708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fondonkaha",
     "wof:parent_id":1108785035,
     "wof:placetype":"locality",

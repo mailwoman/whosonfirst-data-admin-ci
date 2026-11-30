@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.62,9.56333,-3.58,9.60333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115634035844: \"c5d974cb-6ac6-4806-9ea1-0c87e406c769\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2280574
+        "gn:id":2280574,
+        "ovtr:id":"c5d974cb-6ac6-4806-9ea1-0c87e406c769"
     },
     "wof:country":"CI",
     "wof:geomhash":"c524fbf943b9e60543b6e8876755e7a2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259910269,
-    "wof:lastmodified":1566643728,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiobiel",
     "wof:parent_id":1108785049,
     "wof:placetype":"locality",

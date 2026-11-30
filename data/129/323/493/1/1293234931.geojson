@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.58047,5.6954,-5.54047,5.7354",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8963506425555: \"f1b44ac0-c53e-49b3-b37a-f4acc0983029\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2286022
+        "gn:id":2286022,
+        "ovtr:id":"f1b44ac0-c53e-49b3-b37a-f4acc0983029"
     },
     "wof:country":"CI",
     "wof:geomhash":"23d9645d2ba82de7a6cf1621fe99af41",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293234931,
-    "wof:lastmodified":1566642912,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kouasililie",
     "wof:parent_id":1108784999,
     "wof:placetype":"locality",

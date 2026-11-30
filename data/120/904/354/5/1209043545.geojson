@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.50855,6.10211,-7.46855,6.14211",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465311033367: \"194886ba-734e-4f26-840d-89199f9fe622\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2280676
+        "gn:id":2280676,
+        "ovtr:id":"194886ba-734e-4f26-840d-89199f9fe622"
     },
     "wof:country":"CI",
     "wof:geomhash":"221316412be071e4e716c200f62f10ac",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209043545,
-    "wof:lastmodified":1566643225,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tchinkoula",
     "wof:parent_id":85632449,
     "wof:placetype":"locality",

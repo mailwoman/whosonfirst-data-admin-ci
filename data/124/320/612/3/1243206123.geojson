@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.58667,9.36333,-5.54667,9.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8432059965469: \"cb76e4a7-af4f-4335-b326-9bf38292d66f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2291526
+        "gn:id":2291526,
+        "ovtr:id":"cb76e4a7-af4f-4335-b326-9bf38292d66f"
     },
     "wof:country":"CI",
     "wof:geomhash":"e1e99eab1e6d1391c65bc219ec206d72",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243206123,
-    "wof:lastmodified":1566643694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blabokaha",
     "wof:parent_id":1108785029,
     "wof:placetype":"locality",

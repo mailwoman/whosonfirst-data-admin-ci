@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.31331,5.52198,-4.27331,5.56198",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724010754672: \"e8f3e4cc-1ca0-4a9f-9e9a-319c67ffbe80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8536668
+        "gn:id":8536668,
+        "ovtr:id":"e8f3e4cc-1ca0-4a9f-9e9a-319c67ffbe80"
     },
     "wof:country":"CI",
     "wof:geomhash":"ea37dade0add26f7663955a236a08c8b",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209137203,
-    "wof:lastmodified":1566643198,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guebo-II",
     "wof:parent_id":85632449,
     "wof:placetype":"locality",

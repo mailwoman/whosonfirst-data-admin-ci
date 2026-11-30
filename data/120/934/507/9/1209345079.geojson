@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.3262,6.94005,-8.2862,6.98005",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8958426487422: \"73b4c499-bedb-4657-a0d9-1fb29b753c2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2289662
+        "gn:id":2289662,
+        "ovtr:id":"73b4c499-bedb-4657-a0d9-1fb29b753c2f"
     },
     "wof:country":"CI",
     "wof:geomhash":"8ceeb1b282fad4e473770a5ec75136b9",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209345079,
-    "wof:lastmodified":1566643242,
+    "wof:lastmodified":1796066469,
     "wof:name":"Doueleu",
     "wof:parent_id":85632449,
     "wof:placetype":"locality",

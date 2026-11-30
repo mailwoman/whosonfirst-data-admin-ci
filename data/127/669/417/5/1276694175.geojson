@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.83807,6.39457,-4.79807,6.43457",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8947609564269: \"0909f068-006a-4a56-a714-70580cc2ae04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2290124
+        "gn:id":2290124,
+        "ovtr:id":"0909f068-006a-4a56-a714-70580cc2ae04"
     },
     "wof:country":"CI",
     "wof:geomhash":"8e7515155325ab1ad1c601acdbed835b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276694175,
-    "wof:lastmodified":1566643049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Didayaokro",
     "wof:parent_id":1108785001,
     "wof:placetype":"locality",

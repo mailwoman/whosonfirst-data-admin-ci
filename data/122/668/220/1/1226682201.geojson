@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.3308,8.76256,-5.2908,8.80256",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8350064108139: \"168a36d1-3cca-4c05-a14f-df3f528f402d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2287532
+        "gn:id":2287532,
+        "ovtr:id":"168a36d1-3cca-4c05-a14f-df3f528f402d"
     },
     "wof:country":"CI",
     "wof:geomhash":"024bac3b8d45e892bbcf758c449157e2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226682201,
-    "wof:lastmodified":1566643837,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kananwolo",
     "wof:parent_id":1108785041,
     "wof:placetype":"locality",

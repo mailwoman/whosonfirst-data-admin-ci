@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.48221,7.35556,-6.44221,7.39556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734848861692: \"213bcf54-6d4b-4228-ac44-18158a7116ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2290878
+        "gn:id":2290878,
+        "ovtr:id":"213bcf54-6d4b-4228-ac44-18158a7116ac"
     },
     "wof:country":"CI",
     "wof:geomhash":"cb4538235c7ce8ddefb2b268d19ba54b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310139881,
-    "wof:lastmodified":1566643391,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bouitafla",
     "wof:parent_id":1108785023,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.36139,6.73611,-3.32139,6.77611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8934340398896: \"a046a818-32c8-4239-b97a-6a275216e0be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2289415
+        "gn:id":2289415,
+        "ovtr:id":"a046a818-32c8-4239-b97a-6a275216e0be"
     },
     "wof:country":"CI",
     "wof:geomhash":"46ecad3b12aeab94a00b58328e0423c5",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327063987,
-    "wof:lastmodified":1566642574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abronambue",
     "wof:parent_id":1108784983,
     "wof:placetype":"locality",

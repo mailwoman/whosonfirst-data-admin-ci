@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.76065,9.28557,-5.72065,9.32557",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8915453297788: \"ceb6bc55-2d8e-42be-b0c4-416fda8b5e3a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2280219
+        "gn:id":2280219,
+        "ovtr:id":"ceb6bc55-2d8e-42be-b0c4-416fda8b5e3a"
     },
     "wof:country":"CI",
     "wof:geomhash":"edd5270db2bad2081afd64149111cf25",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293326693,
-    "wof:lastmodified":1566642954,
+    "wof:lastmodified":1796066469,
     "wof:name":"Troupoungo",
     "wof:parent_id":1108785029,
     "wof:placetype":"locality",

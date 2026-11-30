@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.48023,7.66684,-7.44023,7.70684",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8543280739125: \"554f0574-c5c5-487c-aeff-77863d34f9b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2291484
+        "gn:id":2291484,
+        "ovtr:id":"554f0574-c5c5-487c-aeff-77863d34f9b6"
     },
     "wof:country":"CI",
     "wof:geomhash":"71a81365e7e1f1c65632100990363ec4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310435741,
-    "wof:lastmodified":1566643432,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blagouin",
     "wof:parent_id":1108785021,
     "wof:placetype":"locality",

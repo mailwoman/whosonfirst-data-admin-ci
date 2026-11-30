@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.22166,6.70607,-5.18166,6.74607",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8755458832664: \"9210ea1f-11bb-42b9-a492-579e033ef6b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2284783
+        "gn:id":2284783,
+        "ovtr:id":"9210ea1f-11bb-42b9-a492-579e033ef6b6"
     },
     "wof:country":"CI",
     "wof:geomhash":"0cc72b7937d3c4c34164762b82bfc9ba",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1326458783,
-    "wof:lastmodified":1566642615,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lugbakro",
     "wof:parent_id":1108784993,
     "wof:placetype":"locality",

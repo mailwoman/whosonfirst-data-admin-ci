@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.32552,7.14499,-3.28552,7.18499",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8363486831465: \"93279561-6333-49c0-a1c1-39ac46a4ae14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2280449
+        "gn:id":2280449,
+        "ovtr:id":"93279561-6333-49c0-a1c1-39ac46a4ae14"
     },
     "wof:country":"CI",
     "wof:geomhash":"69bfbabbb256c0b4850c998854ea877e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326661095,
-    "wof:lastmodified":1566642634,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tongouolan",
     "wof:parent_id":1108784983,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.26794,9.41636,-3.22794,9.45636",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8512660492486: \"9af55710-af1d-4b87-be4b-8f22ace4abcf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2280031
+        "gn:id":2280031,
+        "ovtr:id":"9af55710-af1d-4b87-be4b-8f22ace4abcf"
     },
     "wof:country":"CI",
     "wof:geomhash":"26e00066ef75c099a56de6c7066a8313",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260013391,
-    "wof:lastmodified":1566643318,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vilayo",
     "wof:parent_id":1108785049,
     "wof:placetype":"locality",

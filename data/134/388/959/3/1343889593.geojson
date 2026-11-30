@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.33331,7.21912,-3.29331,7.25912",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8060333041530: \"02eaeee6-a695-4b07-8e24-1e32ae92cf9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2279671
+        "gn:id":2279671,
+        "ovtr:id":"02eaeee6-a695-4b07-8e24-1e32ae92cf9e"
     },
     "wof:country":"CI",
     "wof:geomhash":"1dbe05377a984c3d1a231cf2ef2738d9",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343889593,
-    "wof:lastmodified":1566642852,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yebouakro",
     "wof:parent_id":1108784983,
     "wof:placetype":"locality",

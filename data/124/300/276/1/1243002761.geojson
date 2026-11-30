@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.87357,10.01827,-6.83357,10.05827",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8320595819071: \"bb632228-fa2a-482f-b53b-3af193b5b3e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2282021
+        "gn:id":2282021,
+        "ovtr:id":"bb632228-fa2a-482f-b53b-3af193b5b3e7"
     },
     "wof:country":"CI",
     "wof:geomhash":"a033fdb72a76ffe848cf34d2de6defe0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243002761,
-    "wof:lastmodified":1566643580,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sanhala",
     "wof:parent_id":1108785027,
     "wof:placetype":"locality",

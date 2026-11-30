@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.42143,5.80056,-7.38143,5.84056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307060014854: \"b8448eb3-905a-4402-9ca3-7b62331cc205\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,6 +48,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":2282610,
+        "ovtr:id":"b8448eb3-905a-4402-9ca3-7b62331cc205",
         "wk:page":"Paul%C3%A9oula"
     },
     "wof:country":"CI",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343988435,
-    "wof:lastmodified":1566642727,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pauleoula",
     "wof:parent_id":1108785017,
     "wof:placetype":"locality",

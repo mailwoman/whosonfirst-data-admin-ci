@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.22921,5.12718,-3.18921,5.16718",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8728475064353: \"1f9a3d40-5908-47ea-b73f-94100d657c50\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2597165
+        "gn:id":2597165,
+        "ovtr:id":"1f9a3d40-5908-47ea-b73f-94100d657c50"
     },
     "wof:country":"CI",
     "wof:geomhash":"d57791075d6a6e96b000b9a444e47c1a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327352429,
-    "wof:lastmodified":1566642662,
+    "wof:lastmodified":1796066469,
     "wof:name":"Essoukporeti",
     "wof:parent_id":1108784985,
     "wof:placetype":"locality",

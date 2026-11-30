@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.04799,5.19909,-3.00799,5.23909",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250965163693: \"6f869cf4-9be9-4c5e-9928-825e67d67a24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8032136
+        "gn:id":8032136,
+        "ovtr:id":"6f869cf4-9be9-4c5e-9928-825e67d67a24"
     },
     "wof:country":"CI",
     "wof:geomhash":"731048360e162747fa322ff797f04688",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259618429,
-    "wof:lastmodified":1566643762,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ehania-V7",
     "wof:parent_id":1108784985,
     "wof:placetype":"locality",

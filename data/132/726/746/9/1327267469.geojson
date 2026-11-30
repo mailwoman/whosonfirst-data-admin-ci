@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.34988,6.77943,-7.30988,6.81943",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8306409681759: \"b786f453-8ad8-456a-a1c7-4d247c713687\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2280521
+        "gn:id":2280521,
+        "ovtr:id":"b786f453-8ad8-456a-a1c7-4d247c713687"
     },
     "wof:country":"CI",
     "wof:geomhash":"f9a7116c424f21b928ec1e9abba10763",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327267469,
-    "wof:lastmodified":1566642701,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toazeo",
     "wof:parent_id":1108785019,
     "wof:placetype":"locality",

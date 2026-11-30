@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.73754,7.2792,-7.69754,7.3192",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8770048001735: \"3bcb4d85-fff6-4a4b-9aca-19e0cb9615dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7850658
+        "gn:id":7850658,
+        "ovtr:id":"3bcb4d85-fff6-4a4b-9aca-19e0cb9615dc"
     },
     "wof:country":"CI",
     "wof:geomhash":"61e2af9e7930da8453c818859eeb4f9c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344191749,
-    "wof:lastmodified":1566642815,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gouagonople",
     "wof:parent_id":1108785021,
     "wof:placetype":"locality",

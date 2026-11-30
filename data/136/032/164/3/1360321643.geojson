@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.03043,7.73953,-2.99043,7.77953",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8542682045588: \"eeafd8f5-b8c4-47bd-8ddd-5d855de7152d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2293432
+        "gn:id":2293432,
+        "ovtr:id":"eeafd8f5-b8c4-47bd-8ddd-5d855de7152d"
     },
     "wof:country":"CI",
     "wof:geomhash":"84392295efa95f0a531cdb5d791e40cc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360321643,
-    "wof:lastmodified":1566643511,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adendia",
     "wof:parent_id":1108785053,
     "wof:placetype":"locality",

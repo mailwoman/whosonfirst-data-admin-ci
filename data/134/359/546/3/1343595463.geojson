@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.26032,5.59896,-5.22032,5.63896",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8720974734853: \"1f7dd905-e40f-4f93-885d-7afe5b3e5a28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2291411
+        "gn:id":2291411,
+        "ovtr:id":"1f7dd905-e40f-4f93-885d-7afe5b3e5a28"
     },
     "wof:country":"CI",
     "wof:geomhash":"fbbf7a7071278b405df681ac47828dc5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343595463,
-    "wof:lastmodified":1566642800,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bobeadougou",
     "wof:parent_id":1108784999,
     "wof:placetype":"locality",

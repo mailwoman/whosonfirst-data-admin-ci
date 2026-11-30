@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.86476,7.04992,-6.82476,7.08992",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8682702091428: \"b3228065-d14b-48da-b5e6-769d5ea721db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2284243
+        "gn:id":2284243,
+        "ovtr:id":"b3228065-d14b-48da-b5e6-769d5ea721db"
     },
     "wof:country":"CI",
     "wof:geomhash":"5a5f2a2b48503d585336e922d409f70d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243101077,
-    "wof:lastmodified":1566643713,
+    "wof:lastmodified":1796066469,
     "wof:name":"Monoko Zohi Deux",
     "wof:parent_id":1108785023,
     "wof:placetype":"locality",

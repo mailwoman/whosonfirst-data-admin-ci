@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.03989,5.39597,-5.99989,5.43597",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8930731514461: \"b4369cd4-a89b-4cf5-9787-bbc2095c6995\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2292370
+        "gn:id":2292370,
+        "ovtr:id":"b4369cd4-a89b-4cf5-9787-bbc2095c6995"
     },
     "wof:country":"CI",
     "wof:geomhash":"d745f47033bb9bdb413e525971252ca7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243007395,
-    "wof:lastmodified":1566643573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakadou II",
     "wof:parent_id":1108784981,
     "wof:placetype":"locality",

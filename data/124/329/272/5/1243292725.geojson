@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.6961,7.98067,-6.6561,8.02067",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8920061691154: \"cae1ac93-bdde-4b86-9059-bf04c65a69e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2291578
+        "gn:id":2291578,
+        "ovtr:id":"cae1ac93-bdde-4b86-9059-bf04c65a69e4"
     },
     "wof:country":"CI",
     "wof:geomhash":"8959079c84521fdf2ba2ef47919fd113",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243292725,
-    "wof:lastmodified":1566643701,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bingoro",
     "wof:parent_id":1108785047,
     "wof:placetype":"locality",

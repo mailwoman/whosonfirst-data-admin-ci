@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.31045,7.58423,-7.27045,7.62423",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8542437607963: \"57809290-f6f7-4806-b548-e5a3c21f869d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2596736
+        "gn:id":2596736,
+        "ovtr:id":"57809290-f6f7-4806-b548-e5a3c21f869d"
     },
     "wof:country":"CI",
     "wof:geomhash":"fab32ac9090a14e5b8474a4ba61d1d36",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209251863,
-    "wof:lastmodified":1566643190,
+    "wof:lastmodified":1796066469,
     "wof:name":"Iriguele",
     "wof:parent_id":85632449,
     "wof:placetype":"locality",

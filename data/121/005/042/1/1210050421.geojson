@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.3054,8.12829,-7.2654,8.16829",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601588874722: \"3fa250d6-8926-4d2e-ba1a-999806aca3fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2290992
+        "gn:id":2290992,
+        "ovtr:id":"3fa250d6-8926-4d2e-ba1a-999806aca3fc"
     },
     "wof:country":"CI",
     "wof:geomhash":"3b36e565ea357117f3badb052cac5f85",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210050421,
-    "wof:lastmodified":1566643276,
+    "wof:lastmodified":1796066469,
     "wof:name":"Botoma",
     "wof:parent_id":1108785043,
     "wof:placetype":"locality",

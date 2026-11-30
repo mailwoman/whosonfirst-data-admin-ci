@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.62635,9.29397,-5.58635,9.33397",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8335643947091: \"2bb88387-8126-472d-9694-710f9e08e0cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2284052
+        "gn:id":2284052,
+        "ovtr:id":"2bb88387-8126-472d-9694-710f9e08e0cb"
     },
     "wof:country":"CI",
     "wof:geomhash":"8fe701db64ea2318bd306c6576d26434",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293917763,
-    "wof:lastmodified":1566642865,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nakourbelekaha",
     "wof:parent_id":1108785029,
     "wof:placetype":"locality",

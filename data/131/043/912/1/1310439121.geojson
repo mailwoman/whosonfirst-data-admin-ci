@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.9269,6.02432,-3.8869,6.06432",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8536307431806: \"c35a6622-f6bf-4cfc-8070-9e779872d4f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2284341
+        "gn:id":2284341,
+        "ovtr:id":"c35a6622-f6bf-4cfc-8070-9e779872d4f6"
     },
     "wof:country":"CI",
     "wof:geomhash":"5e3a8fc0d16565abac80ff076a0ccdd8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310439121,
-    "wof:lastmodified":1566643431,
+    "wof:lastmodified":1796066469,
     "wof:name":"Miatzin",
     "wof:parent_id":1108785013,
     "wof:placetype":"locality",

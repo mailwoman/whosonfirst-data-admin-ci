@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.77062,10.3655,-5.73062,10.4055",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8184441753781: \"d1f9969f-6a97-4f5a-9fba-3e0a8affeb46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2283184
+        "gn:id":2283184,
+        "ovtr:id":"d1f9969f-6a97-4f5a-9fba-3e0a8affeb46"
     },
     "wof:country":"CI",
     "wof:geomhash":"91729614c713899685095a2593c8d540",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310441957,
-    "wof:lastmodified":1566643421,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toumoukro",
     "wof:parent_id":1108785035,
     "wof:placetype":"locality",

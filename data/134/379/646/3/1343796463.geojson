@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.41837,5.1281,-3.37837,5.1681",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8442845585439: \"2c619759-0b73-42f4-83fe-c3e208980a9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8032172
+        "gn:id":8032172,
+        "ovtr:id":"2c619759-0b73-42f4-83fe-c3e208980a9b"
     },
     "wof:country":"CI",
     "wof:geomhash":"d1103ad592cb191f9dbe0ae1c40b6707",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343796463,
-    "wof:lastmodified":1566642772,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mabianena",
     "wof:parent_id":1108784985,
     "wof:placetype":"locality",

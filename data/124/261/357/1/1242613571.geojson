@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.76791,8.20779,-7.72791,8.24779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8445581633402: \"31a10a62-cc1a-4991-a0d6-e5c142ee727c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2286740
+        "gn:id":2286740,
+        "ovtr:id":"31a10a62-cc1a-4991-a0d6-e5c142ee727c"
     },
     "wof:country":"CI",
     "wof:geomhash":"8ddd12abf12dd6a63856c3d368666071",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242613571,
-    "wof:lastmodified":1566643621,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koidougou",
     "wof:parent_id":1108785043,
     "wof:placetype":"locality",

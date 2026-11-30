@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.69791,8.85415,-5.65791,8.89415",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8273594447543: \"bc0d192b-1a60-4a17-8bd2-a0f842dfc5bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2283237
+        "gn:id":2283237,
+        "ovtr:id":"bc0d192b-1a60-4a17-8bd2-a0f842dfc5bd"
     },
     "wof:country":"CI",
     "wof:geomhash":"bd22ca4bf79c31edfed862397ca25419",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259718403,
-    "wof:lastmodified":1566643755,
+    "wof:lastmodified":1796066469,
     "wof:name":"Noufire",
     "wof:parent_id":1108785029,
     "wof:placetype":"locality",

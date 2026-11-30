@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.42,9.64667,-5.38,9.68667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465748580405: \"b5c88058-5e56-448b-b3b9-624965a010a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2284050
+        "gn:id":2284050,
+        "ovtr:id":"b5c88058-5e56-448b-b3b9-624965a010a1"
     },
     "wof:country":"CI",
     "wof:geomhash":"a217da88bed391e48c5c59f1460a244b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360315727,
-    "wof:lastmodified":1566643477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nalahavogo",
     "wof:parent_id":1108785029,
     "wof:placetype":"locality",

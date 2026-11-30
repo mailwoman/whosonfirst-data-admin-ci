@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.12672,6.72876,-6.08672,6.76876",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8390937752233: \"44788336-f879-4a15-b753-73ab8675f05e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2292117
+        "gn:id":2292117,
+        "ovtr:id":"44788336-f879-4a15-b753-73ab8675f05e"
     },
     "wof:country":"CI",
     "wof:geomhash":"e56c8500f16e980b4929b6620e12e91d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310040959,
-    "wof:lastmodified":1566643450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bantifla",
     "wof:parent_id":1108785025,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.25333,8.06333,-5.21333,8.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992775157294: \"0d7804eb-5387-4749-922b-e318276110f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2282725
+        "gn:id":2282725,
+        "ovtr:id":"0d7804eb-5387-4749-922b-e318276110f9"
     },
     "wof:country":"CI",
     "wof:geomhash":"f5f861665d906dbfbff83e94a690cd5e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242714805,
-    "wof:lastmodified":1566643672,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pabinkaha",
     "wof:parent_id":1108785041,
     "wof:placetype":"locality",

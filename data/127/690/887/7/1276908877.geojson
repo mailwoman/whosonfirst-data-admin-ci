@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.52,9.84667,-3.48,9.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8953716095135: \"096aff08-1221-4203-a278-5a8c5f1c4736\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2280029
+        "gn:id":2280029,
+        "ovtr:id":"096aff08-1221-4203-a278-5a8c5f1c4736"
     },
     "wof:country":"CI",
     "wof:geomhash":"a89df9153ec6abd2474367ee19c984e4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276908877,
-    "wof:lastmodified":1566643103,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vinverena",
     "wof:parent_id":1108785049,
     "wof:placetype":"locality",

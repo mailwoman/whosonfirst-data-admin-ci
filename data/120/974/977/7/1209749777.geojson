@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.41931,6.78566,-7.37931,6.82566",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8760518498001: \"fbc00ec1-52f8-4b9c-834f-c7302293fadd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2292102
+        "gn:id":2292102,
+        "ovtr:id":"fbc00ec1-52f8-4b9c-834f-c7302293fadd"
     },
     "wof:country":"CI",
     "wof:geomhash":"916f31933b9bf5e7cc047c7b5f0bdb62",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209749777,
-    "wof:lastmodified":1566643248,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baoubli",
     "wof:parent_id":1108785019,
     "wof:placetype":"locality",

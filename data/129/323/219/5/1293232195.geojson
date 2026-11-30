@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.95014,7.8412,-2.91014,7.8812",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8437700153150: \"fd405491-e3c5-497d-a17f-fbe43fb12f10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2287402
+        "gn:id":2287402,
+        "ovtr:id":"fd405491-e3c5-497d-a17f-fbe43fb12f10"
     },
     "wof:country":"CI",
     "wof:geomhash":"dd08878f545862ae239130a2a71adadd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293232195,
-    "wof:lastmodified":1566642905,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karabingue",
     "wof:parent_id":1108785053,
     "wof:placetype":"locality",

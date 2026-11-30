@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.92,8.33,-5.88,8.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8170424447358: \"f5770259-2fb4-4276-8414-5b0baf07028b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2281159
+        "gn:id":2281159,
+        "ovtr:id":"f5770259-2fb4-4276-8414-5b0baf07028b"
     },
     "wof:country":"CI",
     "wof:geomhash":"15a0c6c184f9250ebaf190590c7622e3",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209243417,
-    "wof:lastmodified":1566643176,
+    "wof:lastmodified":1796066469,
     "wof:name":"Swanso",
     "wof:parent_id":85632449,
     "wof:placetype":"locality",

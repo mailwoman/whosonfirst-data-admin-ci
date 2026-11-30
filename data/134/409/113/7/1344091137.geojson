@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.42647,9.00085,-6.38647,9.04085",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504117291561: \"71afd3f9-cd38-4d81-baba-0216aaf9eade\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2284636
+        "gn:id":2284636,
+        "ovtr:id":"71afd3f9-cd38-4d81-baba-0216aaf9eade"
     },
     "wof:country":"CI",
     "wof:geomhash":"7e8249f23c7f6cadaeaec85d0a8fa841",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344091137,
-    "wof:lastmodified":1566642762,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manandougou",
     "wof:parent_id":1108785045,
     "wof:placetype":"locality",

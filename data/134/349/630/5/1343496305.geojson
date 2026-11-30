@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.58917,5.35861,-3.54917,5.39861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8052171212118: \"7cf85401-05aa-4af6-8953-928fea7c9cef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2597098
+        "gn:id":2597098,
+        "ovtr:id":"7cf85401-05aa-4af6-8953-928fea7c9cef"
     },
     "wof:country":"CI",
     "wof:geomhash":"e7270a8af5c85e933fe8b12f6979e4b3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343496305,
-    "wof:lastmodified":1566642788,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vanhamba",
     "wof:parent_id":1108784985,
     "wof:placetype":"locality",

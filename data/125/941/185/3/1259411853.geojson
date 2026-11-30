@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.72246,9.54635,-5.68246,9.58635",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8943453847399: \"f478fa39-b7d8-4908-953a-6edf2434e1cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2289264
+        "gn:id":2289264,
+        "ovtr:id":"f478fa39-b7d8-4908-953a-6edf2434e1cb"
     },
     "wof:country":"CI",
     "wof:geomhash":"985ca63129e779c867e5ad2e7f242426",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259411853,
-    "wof:lastmodified":1566643748,
+    "wof:lastmodified":1796066469,
     "wof:name":"Famankaha",
     "wof:parent_id":1108785029,
     "wof:placetype":"locality",

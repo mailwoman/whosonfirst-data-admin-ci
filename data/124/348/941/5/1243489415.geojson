@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.00319,7.07288,-4.96319,7.11288",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300981076633: \"acc4a09c-f8f2-4464-8a7e-999770ccf235\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2293517
+        "gn:id":2293517,
+        "ovtr:id":"acc4a09c-f8f2-4464-8a7e-999770ccf235"
     },
     "wof:country":"CI",
     "wof:geomhash":"379285bba4380db4c69a8d66bd3b3837",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243489415,
-    "wof:lastmodified":1566643635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abo Blakro",
     "wof:parent_id":1108785001,
     "wof:placetype":"locality",

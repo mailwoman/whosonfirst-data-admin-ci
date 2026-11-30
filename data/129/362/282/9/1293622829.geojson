@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.49999,7.3503,-6.45999,7.3903",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8751555767987: \"776cb3a2-8b80-435d-8a88-492165f0d614\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2281905
+        "gn:id":2281905,
+        "ovtr:id":"776cb3a2-8b80-435d-8a88-492165f0d614"
     },
     "wof:country":"CI",
     "wof:geomhash":"e573a592520fb6a97894538e1a2ac2aa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293622829,
-    "wof:lastmodified":1566642879,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sebouafla",
     "wof:parent_id":1108785023,
     "wof:placetype":"locality",

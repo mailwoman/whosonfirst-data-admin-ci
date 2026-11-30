@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.17409,8.04711,-6.13409,8.08711",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8455320099076: \"11d58f15-07ae-42ae-b1c8-08c255614aeb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2286258
+        "gn:id":2286258,
+        "ovtr:id":"11d58f15-07ae-42ae-b1c8-08c255614aeb"
     },
     "wof:country":"CI",
     "wof:geomhash":"a5956264cdc77fb56d622144652d62a8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310235557,
-    "wof:lastmodified":1566643379,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korotou",
     "wof:parent_id":1108785045,
     "wof:placetype":"locality",

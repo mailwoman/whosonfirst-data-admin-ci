@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.28996,4.4983,-7.24996,4.5383",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8868888579488: \"6be6c26e-f8bf-4402-a961-987b1bbc4935\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2280365
+        "gn:id":2280365,
+        "ovtr:id":"6be6c26e-f8bf-4402-a961-987b1bbc4935"
     },
     "wof:country":"CI",
     "wof:geomhash":"066d3058aa269acb583c922842a7df17",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260317245,
-    "wof:lastmodified":1566643313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toublake",
     "wof:parent_id":421188355,
     "wof:placetype":"locality",

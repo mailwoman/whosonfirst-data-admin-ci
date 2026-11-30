@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.89809,10.22343,-6.85809,10.26343",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8609237618256: \"2f3a1b4d-957a-4cab-afe1-feabbc31f413\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2597194
+        "gn:id":2597194,
+        "ovtr:id":"2f3a1b4d-957a-4cab-afe1-feabbc31f413"
     },
     "wof:country":"CI",
     "wof:geomhash":"c40784e87130f2843d99cba62af9a463",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293525715,
-    "wof:lastmodified":1566642887,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fafala",
     "wof:parent_id":1108784987,
     "wof:placetype":"locality",

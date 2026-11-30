@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.92702,5.8814,-5.88702,5.9214",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8882850726744: \"528eaa73-95e6-4616-abb9-17e8cc6934e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2596870
+        "gn:id":2596870,
+        "ovtr:id":"528eaa73-95e6-4616-abb9-17e8cc6934e5"
     },
     "wof:country":"CI",
     "wof:geomhash":"8c951810df3e98f6e6bdca19b9c2c5f9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259513929,
-    "wof:lastmodified":1566643778,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bouzoupalegnoa",
     "wof:parent_id":1108784995,
     "wof:placetype":"locality",

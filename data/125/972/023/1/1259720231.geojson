@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.37,9.01333,-6.33,9.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8007963991197: \"b10f5a19-ee6e-4706-a0da-aaddb1575826\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2290165
+        "gn:id":2290165,
+        "ovtr:id":"b10f5a19-ee6e-4706-a0da-aaddb1575826"
     },
     "wof:country":"CI",
     "wof:geomhash":"b239bda70f26e11775fbccb4482f980d",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259720231,
-    "wof:lastmodified":1566643799,
+    "wof:lastmodified":1796066469,
     "wof:name":"Diaradougou",
     "wof:parent_id":1108785045,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.97554,6.19819,-6.93554,6.23819",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345757074777: \"1564c046-0fb3-4604-98ee-d76dd9e3b0b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7849875
+        "gn:id":7849875,
+        "ovtr:id":"1564c046-0fb3-4604-98ee-d76dd9e3b0b0"
     },
     "wof:country":"CI",
     "wof:geomhash":"1df66cdb85af0f4aa524e587a55974b3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260317705,
-    "wof:lastmodified":1566643313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lobozoa",
     "wof:parent_id":1108784981,
     "wof:placetype":"locality",

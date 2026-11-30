@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.52472,8.03306,-6.48472,8.07306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8322094299369: \"301461df-1042-4a5f-85c9-acc6cd3cf12a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2281156
+        "gn:id":2281156,
+        "ovtr:id":"301461df-1042-4a5f-85c9-acc6cd3cf12a"
     },
     "wof:country":"CI",
     "wof:geomhash":"96290596c7e25e7fdc4403f2b01915cc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259715171,
-    "wof:lastmodified":1566643753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Swinvilla",
     "wof:parent_id":1108785047,
     "wof:placetype":"locality",

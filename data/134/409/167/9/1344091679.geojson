@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.37576,6.15191,-3.33576,6.19191",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8919504104312: \"9cebb347-fac5-4835-b7c0-a5ca8a11997f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2293200
+        "gn:id":2293200,
+        "ovtr:id":"9cebb347-fac5-4835-b7c0-a5ca8a11997f"
     },
     "wof:country":"CI",
     "wof:geomhash":"fa5ccb6a7166d588162912c7afc532b4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344091679,
-    "wof:lastmodified":1566642754,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akakomoekro",
     "wof:parent_id":1108784983,
     "wof:placetype":"locality",

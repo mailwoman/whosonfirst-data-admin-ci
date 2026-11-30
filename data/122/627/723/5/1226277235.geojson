@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.71083,6.44381,-5.67083,6.48381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8666078751875: \"fae5a240-2416-428f-9aef-80e566ed0a34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2282179
+        "gn:id":2282179,
+        "ovtr:id":"fae5a240-2416-428f-9aef-80e566ed0a34"
     },
     "wof:country":"CI",
     "wof:geomhash":"73cfabdc8ee0109051fed20f77705f96",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226277235,
-    "wof:lastmodified":1566643824,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sakaouo",
     "wof:parent_id":1108784995,
     "wof:placetype":"locality",

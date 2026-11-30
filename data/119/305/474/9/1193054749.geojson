@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.41932,6.91724,-7.37932,6.95724",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8194622881461: \"90243595-20b1-435c-8d15-9209c97d9d29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8536582
+        "gn:id":8536582,
+        "ovtr:id":"90243595-20b1-435c-8d15-9209c97d9d29"
     },
     "wof:country":"CI",
     "wof:geomhash":"3b61c29656eb4240350f75829bca177b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193054749,
-    "wof:lastmodified":1566643290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bahe Seban",
     "wof:parent_id":1108785019,
     "wof:placetype":"locality",

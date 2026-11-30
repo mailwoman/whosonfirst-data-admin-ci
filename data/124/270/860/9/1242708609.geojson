@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.75333,8.33,-3.71333,8.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8428387535174: \"23fe27b7-0d31-4718-a983-abbd52c5974b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2290913
+        "gn:id":2290913,
+        "ovtr:id":"23fe27b7-0d31-4718-a983-abbd52c5974b"
     },
     "wof:country":"CI",
     "wof:geomhash":"8750d72a5ee41b35863461d282e5b86c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242708609,
-    "wof:lastmodified":1566643664,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boudouyo",
     "wof:parent_id":1108785049,
     "wof:placetype":"locality",

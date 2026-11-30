@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.19103,6.69437,-5.15103,6.73437",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8642025515852: \"a9a53732-2ee5-4a94-a4a4-dcefeba86134\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2288153
+        "gn:id":2288153,
+        "ovtr:id":"a9a53732-2ee5-4a94-a4a4-dcefeba86134"
     },
     "wof:country":"CI",
     "wof:geomhash":"2dc3480d07f93971742e34b86c4942ae",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193052361,
-    "wof:lastmodified":1566643290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gouromnankro",
     "wof:parent_id":1108784993,
     "wof:placetype":"locality",

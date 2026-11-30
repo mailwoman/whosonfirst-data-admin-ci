@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.66434,7.40388,-4.62434,7.44388",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8343204546014: \"8d4052e5-109a-4820-81f3-a02d13cf8dd4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2282237
+        "gn:id":2282237,
+        "ovtr:id":"8d4052e5-109a-4820-81f3-a02d13cf8dd4"
     },
     "wof:country":"CI",
     "wof:geomhash":"bed0141f3dc19cc94005158f416e7fab",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260217671,
-    "wof:lastmodified":1566643344,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saaguikro",
     "wof:parent_id":1108785007,
     "wof:placetype":"locality",

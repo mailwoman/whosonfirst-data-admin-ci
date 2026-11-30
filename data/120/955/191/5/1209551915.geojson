@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.0799,6.66936,-5.0399,6.70936",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8800254300655: \"2f942878-f73c-4004-9765-85daaab15623\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2292332
+        "gn:id":2292332,
+        "ovtr:id":"2f942878-f73c-4004-9765-85daaab15623"
     },
     "wof:country":"CI",
     "wof:geomhash":"f28fd7d87c617092caa538e374418a3a",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209551915,
-    "wof:lastmodified":1566643162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakroukro",
     "wof:parent_id":85632449,
     "wof:placetype":"locality",

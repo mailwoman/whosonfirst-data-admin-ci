@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.18776,7.27761,-3.14776,7.31761",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8905708106457: \"0252a01d-598b-41d5-9a5d-38a90ff0c273\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2286209
+        "gn:id":2286209,
+        "ovtr:id":"0252a01d-598b-41d5-9a5d-38a90ff0c273"
     },
     "wof:country":"CI",
     "wof:geomhash":"e5beda8de1ea01eed29a7431b04cf387",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327168153,
-    "wof:lastmodified":1566642718,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotokou-Ayera",
     "wof:parent_id":1108785053,
     "wof:placetype":"locality",

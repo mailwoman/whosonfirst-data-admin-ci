@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.12289,8.45489,-6.08289,8.49489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8543080859123: \"3f09ec62-6308-49cc-bfdc-d5ba5c0b660b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2289502
+        "gn:id":2289502,
+        "ovtr:id":"3f09ec62-6308-49cc-bfdc-d5ba5c0b660b"
     },
     "wof:country":"CI",
     "wof:geomhash":"8d15a51c2400049de4b7da59f1d2abc0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259818343,
-    "wof:lastmodified":1566643791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dyarala",
     "wof:parent_id":1108785045,
     "wof:placetype":"locality",

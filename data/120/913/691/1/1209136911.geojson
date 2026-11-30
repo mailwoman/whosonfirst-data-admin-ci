@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.50291,10.3786,-7.46291,10.4186",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8407016456909: \"8e3d7d8d-39cb-4be8-b302-367a880363f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2280735
+        "gn:id":2280735,
+        "ovtr:id":"8e3d7d8d-39cb-4be8-b302-367a880363f1"
     },
     "wof:country":"CI",
     "wof:geomhash":"5a44c04fc76345c17c1ec7530877d870",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209136911,
-    "wof:lastmodified":1566643196,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiefinzo",
     "wof:parent_id":85632449,
     "wof:placetype":"locality",

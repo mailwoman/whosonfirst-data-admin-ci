@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.50244,6.81092,-4.46244,6.85092",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8830246089378: \"6c72ac35-fa09-4d64-b0ab-883ca5384024\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2286115
+        "gn:id":2286115,
+        "ovtr:id":"6c72ac35-fa09-4d64-b0ab-883ca5384024"
     },
     "wof:country":"CI",
     "wof:geomhash":"8fa5dcecd3331e2fd7d2bb7334ec1328",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259419083,
-    "wof:lastmodified":1566643739,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kouakoubroukro",
     "wof:parent_id":1108785007,
     "wof:placetype":"locality",

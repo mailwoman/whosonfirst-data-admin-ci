@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.46299,4.61347,-7.42299,4.65347",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8505620835956: \"ad67eacb-eb52-45ad-ae2e-ea7d423d6b7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2280946
+        "gn:id":2280946,
+        "ovtr:id":"ad67eacb-eb52-45ad-ae2e-ea7d423d6b7b"
     },
     "wof:country":"CI",
     "wof:geomhash":"f20eb21438a712de32922928b9628848",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209951241,
-    "wof:lastmodified":1566643215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taouroke",
     "wof:parent_id":421188355,
     "wof:placetype":"locality",

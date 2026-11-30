@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.63923,7.81797,-7.59923,7.85797",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8905577406675: \"9b41f3f4-e599-4a8d-8891-f16a03d469ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2279219
+        "gn:id":2279219,
+        "ovtr:id":"9b41f3f4-e599-4a8d-8891-f16a03d469ca"
     },
     "wof:country":"CI",
     "wof:geomhash":"e643114849a20f0d4eae8a3c12d39ca2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259714919,
-    "wof:lastmodified":1566643752,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zouzousso I",
     "wof:parent_id":1108785021,
     "wof:placetype":"locality",

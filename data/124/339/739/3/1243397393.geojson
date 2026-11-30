@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.53176,6.75596,-3.49176,6.79596",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8182194866843: \"08d67001-3e5d-41f7-9af0-104946bde3d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2293147
+        "gn:id":2293147,
+        "ovtr:id":"08d67001-3e5d-41f7-9af0-104946bde3d9"
     },
     "wof:country":"CI",
     "wof:geomhash":"967bc103a830907de30b19207e9be14c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243397393,
-    "wof:lastmodified":1566643592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akokoro",
     "wof:parent_id":1108784983,
     "wof:placetype":"locality",

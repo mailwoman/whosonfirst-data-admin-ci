@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.13813,4.9075,-6.09813,4.9475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8466486998714: \"3b2d9466-9128-42ec-81a4-03f338156dee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2285512
+        "gn:id":2285512,
+        "ovtr:id":"3b2d9466-9128-42ec-81a4-03f338156dee"
     },
     "wof:country":"CI",
     "wof:geomhash":"7c8d3d9025bb20e2c2971781ef32d7f2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209953639,
-    "wof:lastmodified":1566643208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lableko",
     "wof:parent_id":1108784977,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.77868,7.04378,-3.73868,7.08378",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8705006584530: \"f666d81e-a6d9-4e36-86c9-04d4e051130e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2283712
+        "gn:id":2283712,
+        "ovtr:id":"f666d81e-a6d9-4e36-86c9-04d4e051130e"
     },
     "wof:country":"CI",
     "wof:geomhash":"853030b59407a99f8b2d83593fe3baa5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293526261,
-    "wof:lastmodified":1566642883,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngatakro",
     "wof:parent_id":1108785003,
     "wof:placetype":"locality",

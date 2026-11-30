@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.19128,6.89504,-8.15128,6.93504",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8834361487272: \"e402b852-2154-46f4-9722-ab10e25b3003\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2285390
+        "gn:id":2285390,
+        "ovtr:id":"e402b852-2154-46f4-9722-ab10e25b3003"
     },
     "wof:country":"CI",
     "wof:geomhash":"11e74c9beb738e930c05e5addb397efb",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360221501,
-    "wof:lastmodified":1566643469,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lawampleu",
     "wof:parent_id":1108785021,
     "wof:placetype":"locality",

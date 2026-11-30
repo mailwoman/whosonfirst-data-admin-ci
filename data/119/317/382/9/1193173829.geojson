@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.99752,9.30657,-6.95752,9.34657",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845220870503: \"25a6854e-948e-492b-81e8-aa87af1a5414\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2283590
+        "gn:id":2283590,
+        "ovtr:id":"25a6854e-948e-492b-81e8-aa87af1a5414"
     },
     "wof:country":"CI",
     "wof:geomhash":"4e99af28749d1c70334c558a9c5e54e8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193173829,
-    "wof:lastmodified":1566643303,
+    "wof:lastmodified":1796066469,
     "wof:name":"Niamasso",
     "wof:parent_id":1108784989,
     "wof:placetype":"locality",

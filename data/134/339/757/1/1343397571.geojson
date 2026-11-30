@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.27777,9.4768,-6.23777,9.5168",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8588673752872: \"be0bbd37-7a77-4300-b793-a32fe26a978a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2284272
+        "gn:id":2284272,
+        "ovtr:id":"be0bbd37-7a77-4300-b793-a32fe26a978a"
     },
     "wof:country":"CI",
     "wof:geomhash":"125e5457143b003bd125ff8fec651fe7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343397571,
-    "wof:lastmodified":1566642735,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohouele",
     "wof:parent_id":1108785027,
     "wof:placetype":"locality",

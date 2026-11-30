@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.59029,8.83997,-5.55029,8.87997",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8054048837236: \"796011d3-971a-49fd-86e9-d50ad0ed7d78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2284887
+        "gn:id":2284887,
+        "ovtr:id":"796011d3-971a-49fd-86e9-d50ad0ed7d78"
     },
     "wof:country":"CI",
     "wof:geomhash":"493f1d7722f8b69d3229282f463bf759",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276908855,
-    "wof:lastmodified":1566643107,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lotialga",
     "wof:parent_id":1108785041,
     "wof:placetype":"locality",

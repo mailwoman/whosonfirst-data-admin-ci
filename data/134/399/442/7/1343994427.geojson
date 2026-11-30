@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.67248,8.10834,-5.63248,8.14834",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8579159414703: \"0dd5aaa6-efcc-46f1-8041-574ff47348a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2285217
+        "gn:id":2285217,
+        "ovtr:id":"0dd5aaa6-efcc-46f1-8041-574ff47348a9"
     },
     "wof:country":"CI",
     "wof:geomhash":"ac30c76a01d1576bc0bbc2c43c7a6b3b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343994427,
-    "wof:lastmodified":1566642747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ligbiso",
     "wof:parent_id":1108785045,
     "wof:placetype":"locality",

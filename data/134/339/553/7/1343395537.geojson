@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.04644,7.22233,-5.00644,7.26233",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8562120472248: \"e341363a-23de-47bd-bc19-37901a51af46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2280487
+        "gn:id":2280487,
+        "ovtr:id":"e341363a-23de-47bd-bc19-37901a51af46"
     },
     "wof:country":"CI",
     "wof:geomhash":"de42241952514e4a76be741e3ec3a91a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343395537,
-    "wof:lastmodified":1566642735,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tolabonou",
     "wof:parent_id":1108785001,
     "wof:placetype":"locality",

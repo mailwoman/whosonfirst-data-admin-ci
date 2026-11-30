@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.70597,6.07977,-5.66597,6.11977",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8379203116778: \"0fcbd226-748f-40ad-b8c8-03c852d9dad5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2284692
+        "gn:id":2284692,
+        "ovtr:id":"0fcbd226-748f-40ad-b8c8-03c852d9dad5"
     },
     "wof:country":"CI",
     "wof:geomhash":"72a9ff6bce70a1ba921d234a2c0348c6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360315891,
-    "wof:lastmodified":1566643478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Makoberi",
     "wof:parent_id":1108784999,
     "wof:placetype":"locality",

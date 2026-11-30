@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.43623,6.8605,-7.39623,6.9005",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8873155412998: \"be082625-c306-404d-b174-409caa14f69e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7848485
+        "gn:id":7848485,
+        "ovtr:id":"be082625-c306-404d-b174-409caa14f69e"
     },
     "wof:country":"CI",
     "wof:geomhash":"5efd86c3fe1c1de9e6fb32c97f665c75",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327064577,
-    "wof:lastmodified":1566642584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Delobly",
     "wof:parent_id":1108785019,
     "wof:placetype":"locality",

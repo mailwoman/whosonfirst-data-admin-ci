@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.27476,7.48959,-3.23476,7.52959",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8051014538363: \"24c71585-221c-46eb-82bd-9846972cac19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2285829
+        "gn:id":2285829,
+        "ovtr:id":"24c71585-221c-46eb-82bd-9846972cac19"
     },
     "wof:country":"CI",
     "wof:geomhash":"6465d3cafbae0a80b6574fbef5eddf00",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310042189,
-    "wof:lastmodified":1566643444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koun-Abroussou",
     "wof:parent_id":1108785053,
     "wof:placetype":"locality",

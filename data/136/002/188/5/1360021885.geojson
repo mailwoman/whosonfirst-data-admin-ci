@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.36107,5.91425,-6.32107,5.95425",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8214622093658: \"0fe2c225-cc7d-45d1-bcc5-7365cc27ace0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2285672
+        "gn:id":2285672,
+        "ovtr:id":"0fe2c225-cc7d-45d1-bcc5-7365cc27ace0"
     },
     "wof:country":"CI",
     "wof:geomhash":"3d4cfaaf7957d114a74d6bb3c76b9d66",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360021885,
-    "wof:lastmodified":1566643516,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koziayo I",
     "wof:parent_id":1108784981,
     "wof:placetype":"locality",

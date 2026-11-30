@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.71271,7.04743,-3.67271,7.08743",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450588375170: \"e6d60bb6-21b7-4918-b9e8-538becebbb7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2293407
+        "gn:id":2293407,
+        "ovtr:id":"e6d60bb6-21b7-4918-b9e8-538becebbb7a"
     },
     "wof:country":"CI",
     "wof:geomhash":"8835b2c736e1b3e8f7200c2ab8914cc3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293323177,
-    "wof:lastmodified":1566642963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adiekro",
     "wof:parent_id":1108785003,
     "wof:placetype":"locality",

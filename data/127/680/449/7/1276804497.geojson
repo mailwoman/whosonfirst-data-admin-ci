@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.90591,7.02434,-7.86591,7.06434",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8963430051703: \"68cf5f62-8059-40ed-83e2-95ea09979a94\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2285889
+        "gn:id":2285889,
+        "ovtr:id":"68cf5f62-8059-40ed-83e2-95ea09979a94"
     },
     "wof:country":"CI",
     "wof:geomhash":"2e845feee343082cc8a8edaec4487f7d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276804497,
-    "wof:lastmodified":1566643031,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koulaeoue",
     "wof:parent_id":1108785019,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.27274,9.76492,-3.23274,9.80492",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8050688912150: \"f2ab73f9-a484-4a9e-8c89-78e2e255ff77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2286950
+        "gn:id":2286950,
+        "ovtr:id":"f2ab73f9-a484-4a9e-8c89-78e2e255ff77"
     },
     "wof:country":"CI",
     "wof:geomhash":"4a158b3e70b657ade8be6efb86185adf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360119553,
-    "wof:lastmodified":1566643493,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kobinou",
     "wof:parent_id":1108785049,
     "wof:placetype":"locality",

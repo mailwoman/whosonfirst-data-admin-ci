@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.88753,5.89465,-5.84753,5.93465",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8108506354327: \"c72f9f33-59d7-4d45-8796-db2b3c120097\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2285634
+        "gn:id":2285634,
+        "ovtr:id":"c72f9f33-59d7-4d45-8796-db2b3c120097"
     },
     "wof:country":"CI",
     "wof:geomhash":"46a48d2eea32e5c27353c2eb112cfba5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276366067,
-    "wof:lastmodified":1566643124,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krabalilie",
     "wof:parent_id":1108784995,
     "wof:placetype":"locality",

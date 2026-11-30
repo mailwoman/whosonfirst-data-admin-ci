@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.96633,8.20631,-7.92633,8.24631",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109440336025: \"bbbadc87-a621-47c1-8767-54e2d20fe475\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2288836
+        "gn:id":2288836,
+        "ovtr:id":"bbbadc87-a621-47c1-8767-54e2d20fe475"
     },
     "wof:country":"CI",
     "wof:geomhash":"5fd181b26a1c19839f993224610d6f28",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310236199,
-    "wof:lastmodified":1566643376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gadoutolo",
     "wof:parent_id":1108785043,
     "wof:placetype":"locality",

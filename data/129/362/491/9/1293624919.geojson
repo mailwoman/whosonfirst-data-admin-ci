@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.42034,9.18915,-7.38034,9.22915",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271831942134: \"cc9ec382-3ada-4179-8add-8c50a2dfe84e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2283440
+        "gn:id":2283440,
+        "ovtr:id":"cc9ec382-3ada-4179-8add-8c50a2dfe84e"
     },
     "wof:country":"CI",
     "wof:geomhash":"907e035d320dcb18e93792520e1d5984",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293624919,
-    "wof:lastmodified":1566642876,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nieneso",
     "wof:parent_id":1108784989,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.70922,8.20364,-5.66922,8.24364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115863201462: \"6df02e43-8336-43a5-a363-12f271a3c02e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2289452
+        "gn:id":2289452,
+        "ovtr:id":"6df02e43-8336-43a5-a363-12f271a3c02e"
     },
     "wof:country":"CI",
     "wof:geomhash":"ab33bb568346865415f881aed4733f09",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360021881,
-    "wof:lastmodified":1566643515,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dyoroudougou",
     "wof:parent_id":1108785045,
     "wof:placetype":"locality",

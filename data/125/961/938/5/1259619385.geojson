@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.64975,7.85612,-6.60975,7.89612",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8311250473004: \"bd8f8f10-c740-42fd-a093-c875825376c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2290209
+        "gn:id":2290209,
+        "ovtr:id":"bd8f8f10-c740-42fd-a093-c875825376c6"
     },
     "wof:country":"CI",
     "wof:geomhash":"59e4c454daf34a8507dce24f0f640314",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259619385,
-    "wof:lastmodified":1566643760,
+    "wof:lastmodified":1796066469,
     "wof:name":"Diamina",
     "wof:parent_id":1108785047,
     "wof:placetype":"locality",

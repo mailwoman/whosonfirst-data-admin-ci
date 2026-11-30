@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.3994,5.89321,-5.3594,5.93321",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8528830317565: \"fc001d64-330e-49a3-898b-993d6800cac6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2290755
+        "gn:id":2290755,
+        "ovtr:id":"fc001d64-330e-49a3-898b-993d6800cac6"
     },
     "wof:country":"CI",
     "wof:geomhash":"dff8943452075c262d375558f9da0e7a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292939731,
-    "wof:lastmodified":1566642901,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brabori",
     "wof:parent_id":1108784999,
     "wof:placetype":"locality",

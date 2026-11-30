@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.52223,6.4745,-6.48223,6.5145",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8878547133759: \"45942f6c-f524-4b07-bc78-12d320d4d6db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2291727
+        "gn:id":2291727,
+        "ovtr:id":"45942f6c-f524-4b07-bc78-12d320d4d6db"
     },
     "wof:country":"CI",
     "wof:geomhash":"f264627ebaa67f7fb18aa8c9a05349f0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242608075,
-    "wof:lastmodified":1566643629,
+    "wof:lastmodified":1796066469,
     "wof:name":"Besereguhe",
     "wof:parent_id":1108785023,
     "wof:placetype":"locality",

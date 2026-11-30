@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.4101,4.37593,-7.3701,4.41593",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8932950071025: \"ca3318a6-5957-4173-a9b3-1190c5c0b073\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2292092
+        "gn:id":2292092,
+        "ovtr:id":"ca3318a6-5957-4173-a9b3-1190c5c0b073"
     },
     "wof:country":"CI",
     "wof:geomhash":"7438f64536658b99d3d6184164635990",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1277016865,
-    "wof:lastmodified":1566643004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baouloke",
     "wof:parent_id":421188355,
     "wof:placetype":"locality",

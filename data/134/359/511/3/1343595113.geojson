@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.41964,6.58291,-8.37964,6.62291",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8071350070635: \"424f2c1c-0a1b-49f5-aa5a-cce80120c05f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2292340
+        "gn:id":2292340,
+        "ovtr:id":"424f2c1c-0a1b-49f5-aa5a-cce80120c05f"
     },
     "wof:country":"CI",
     "wof:geomhash":"c0b0c25474c4d9d1b952704fcc792427",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343595113,
-    "wof:lastmodified":1566642796,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakpani",
     "wof:parent_id":1108785017,
     "wof:placetype":"locality",

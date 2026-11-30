@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.82678,6.83138,-4.78678,6.87138",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8052153360520: \"7905b8a3-7b8f-408f-9126-8ad32ca2ecfc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7859740
+        "gn:id":7859740,
+        "ovtr:id":"7905b8a3-7b8f-408f-9126-8ad32ca2ecfc"
     },
     "wof:country":"CI",
     "wof:geomhash":"418576252d28ae4d781db14336092a73",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343798429,
-    "wof:lastmodified":1566642764,
+    "wof:lastmodified":1796066469,
     "wof:name":"Irianikro",
     "wof:parent_id":1108785007,
     "wof:placetype":"locality",

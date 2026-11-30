@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.31974,6.92215,-8.27974,6.96215",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8262693960909: \"041af4fc-45ac-48e8-8eb2-3c2a5970b63a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7848870
+        "gn:id":7848870,
+        "ovtr:id":"041af4fc-45ac-48e8-8eb2-3c2a5970b63a"
     },
     "wof:country":"CI",
     "wof:geomhash":"8f0f5918a115519c19456d5a35dcc098",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209043181,
-    "wof:lastmodified":1566643231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gnonle",
     "wof:parent_id":85632449,
     "wof:placetype":"locality",

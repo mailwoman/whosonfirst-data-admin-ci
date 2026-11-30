@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.22527,7.339,-7.18527,7.379",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8982787894208: \"5a5099d6-0570-4470-87be-f099c43b3cd6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":2282310,
+        "ovtr:id":"5a5099d6-0570-4470-87be-f099c43b3cd6",
         "wk:page":"Poumbly"
     },
     "wof:country":"CI",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1344092519,
-    "wof:lastmodified":1566642757,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poumbly",
     "wof:parent_id":1108785019,
     "wof:placetype":"locality",

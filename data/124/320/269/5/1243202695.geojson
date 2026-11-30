@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.39644,7.3683,-7.35644,7.4083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8779770528081: \"00616272-9bc5-4f53-b042-920a97cdbc71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2289291
+        "gn:id":2289291,
+        "ovtr:id":"00616272-9bc5-4f53-b042-920a97cdbc71"
     },
     "wof:country":"CI",
     "wof:geomhash":"39167920509fb973ad1a5a80b956793b",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1243202695,
-    "wof:lastmodified":1566643692,
+    "wof:lastmodified":1796066469,
     "wof:name":"Facobly",
     "wof:parent_id":1108785019,
     "wof:placetype":"locality",

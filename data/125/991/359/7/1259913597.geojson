@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.73921,8.14477,-6.69921,8.18477",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8047697201350: \"352612b2-07a4-40e4-b0d6-6bbddd579024\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2281184
+        "gn:id":2281184,
+        "ovtr:id":"352612b2-07a4-40e4-b0d6-6bbddd579024"
     },
     "wof:country":"CI",
     "wof:geomhash":"84bea80acef4826b7bcd76ff58cc1fc3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259913597,
-    "wof:lastmodified":1566643726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Souroumana",
     "wof:parent_id":1108785047,
     "wof:placetype":"locality",

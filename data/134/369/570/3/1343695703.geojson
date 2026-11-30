@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.861,5.84958,-5.821,5.88958",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981781298472: \"45996cc6-5fad-4362-9f4a-c4972722f0a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2288711
+        "gn:id":2288711,
+        "ovtr:id":"45996cc6-5fad-4362-9f4a-c4972722f0a9"
     },
     "wof:country":"CI",
     "wof:geomhash":"624540d913d1305e7b1790413601c169",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343695703,
-    "wof:lastmodified":1566642811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gbakorahoin",
     "wof:parent_id":1108784999,
     "wof:placetype":"locality",

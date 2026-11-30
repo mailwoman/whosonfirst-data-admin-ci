@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.73882,8.08345,-5.69882,8.12345",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8144160924105: \"7540a41a-f7a9-4f49-8af0-028033862ced\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2290605
+        "gn:id":2290605,
+        "ovtr:id":"7540a41a-f7a9-4f49-8af0-028033862ced"
     },
     "wof:country":"CI",
     "wof:geomhash":"080b82747265442f638d8a54b9c94ffc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326867009,
-    "wof:lastmodified":1566642602,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dabakaratou",
     "wof:parent_id":1108785045,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.28138,7.71493,-5.24138,7.75493",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423079051693: \"a733a730-5bfa-4000-846d-b899ea08a675\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2291905
+        "gn:id":2291905,
+        "ovtr:id":"a733a730-5bfa-4000-846d-b899ea08a675"
     },
     "wof:country":"CI",
     "wof:geomhash":"63d594e4190caa42183aa2457427b950",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209449693,
-    "wof:lastmodified":1566643260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beheke",
     "wof:parent_id":85632449,
     "wof:placetype":"locality",

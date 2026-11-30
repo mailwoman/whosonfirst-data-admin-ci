@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.63833,6.98222,-4.59833,7.02222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765680815162: \"167665e8-75fe-4e6d-93cb-91a284bfe766\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2281062
+        "gn:id":2281062,
+        "ovtr:id":"167665e8-75fe-4e6d-93cb-91a284bfe766"
     },
     "wof:country":"CI",
     "wof:geomhash":"70478e61120b15fda603ba6676733a82",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310136519,
-    "wof:lastmodified":1566643385,
+    "wof:lastmodified":1796066469,
     "wof:name":"Takikro",
     "wof:parent_id":1108785007,
     "wof:placetype":"locality",

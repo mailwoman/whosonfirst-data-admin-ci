@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.36831,7.45231,-7.32831,7.49231",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403478463795: \"384636e3-2592-4333-bc9b-93cd306ee745\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2279232
+        "gn:id":2279232,
+        "ovtr:id":"384636e3-2592-4333-bc9b-93cd306ee745"
     },
     "wof:country":"CI",
     "wof:geomhash":"6de20a2c450035fd5977c39aca007fdc",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360120659,
-    "wof:lastmodified":1566643466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zouata",
     "wof:parent_id":1108785019,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.16884,5.37738,-4.12884,5.41738",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8781568486393: \"5fb5b278-2e00-48a5-acf2-268f6009f5bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8031499
+        "gn:id":8031499,
+        "ovtr:id":"5fb5b278-2e00-48a5-acf2-268f6009f5bb"
     },
     "wof:country":"CI",
     "wof:geomhash":"b3bf838b4579b78bfe9b2fdc50519c0e",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242812167,
-    "wof:lastmodified":1566643609,
+    "wof:lastmodified":1796066469,
     "wof:name":"Allokoa",
     "wof:parent_id":1108784991,
     "wof:placetype":"locality",

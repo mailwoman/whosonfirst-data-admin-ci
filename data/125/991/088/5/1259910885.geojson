@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.58309,7.64541,-5.54309,7.68541",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8924330123700: \"74008931-1596-4778-9219-59e68a821e38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2280295
+        "gn:id":2280295,
+        "ovtr:id":"74008931-1596-4778-9219-59e68a821e38"
     },
     "wof:country":"CI",
     "wof:geomhash":"a3e800d43d0c3137f7d4653a53c2d6d1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259910885,
-    "wof:lastmodified":1566643727,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tounzuebo",
     "wof:parent_id":1108785039,
     "wof:placetype":"locality",

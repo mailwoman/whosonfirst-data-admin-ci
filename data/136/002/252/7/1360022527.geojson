@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.12,7.13,-3.08,7.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8158135894586: \"4d8e57f3-1a16-40da-bc08-149bbb99afe9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2286089
+        "gn:id":2286089,
+        "ovtr:id":"4d8e57f3-1a16-40da-bc08-149bbb99afe9"
     },
     "wof:country":"CI",
     "wof:geomhash":"4c17fe597745354092d0d1bbe0acc116",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360022527,
-    "wof:lastmodified":1566643518,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kouakourou",
     "wof:parent_id":1108785053,
     "wof:placetype":"locality",

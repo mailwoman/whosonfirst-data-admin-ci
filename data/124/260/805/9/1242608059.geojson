@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.66114,8.95696,-5.62114,8.99696",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8192648666610: \"6fe0c60b-6c74-48a4-8854-e037fb58d254\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2281413
+        "gn:id":2281413,
+        "ovtr:id":"6fe0c60b-6c74-48a4-8854-e037fb58d254"
     },
     "wof:country":"CI",
     "wof:geomhash":"4bf9852f9cd0745dd30f76c1f11307c1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242608059,
-    "wof:lastmodified":1566643628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Solokaha",
     "wof:parent_id":1108785029,
     "wof:placetype":"locality",

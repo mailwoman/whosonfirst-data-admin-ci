@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.25091,7.53044,-3.21091,7.57044",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8050113108102: \"ab93f101-2700-4bb3-ab33-c03411bc29ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2283696
+        "gn:id":2283696,
+        "ovtr:id":"ab93f101-2700-4bb3-ab33-c03411bc29ff"
     },
     "wof:country":"CI",
     "wof:geomhash":"2353704719de107f9b15e72d209fde1e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293718709,
-    "wof:lastmodified":1566642920,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngolato",
     "wof:parent_id":1108785053,
     "wof:placetype":"locality",

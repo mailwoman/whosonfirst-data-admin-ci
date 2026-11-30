@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.50796,7.25738,-7.46796,7.29738",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8505369669582: \"1d01e308-3ae8-495b-8e1d-fd3969ee9841\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2289451
+        "gn:id":2289451,
+        "ovtr:id":"1d01e308-3ae8-495b-8e1d-fd3969ee9841"
     },
     "wof:country":"CI",
     "wof:geomhash":"27b1706fa627e914fa2282fb4c29766d",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209645697,
-    "wof:lastmodified":1566643150,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dyotrou",
     "wof:parent_id":85632449,
     "wof:placetype":"locality",

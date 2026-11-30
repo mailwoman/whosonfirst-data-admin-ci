@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.19069,7.15858,-8.15069,7.19858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8132380011304: \"dbad5601-f221-42ed-a787-a84d4cbbbb5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7849343
+        "gn:id":7849343,
+        "ovtr:id":"dbad5601-f221-42ed-a787-a84d4cbbbb5a"
     },
     "wof:country":"CI",
     "wof:geomhash":"d47bff238f51f92aab4715100c295149",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193052061,
-    "wof:lastmodified":1566643291,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bouempleu",
     "wof:parent_id":1108785021,
     "wof:placetype":"locality",

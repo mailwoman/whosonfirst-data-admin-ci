@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.47935,10.52613,-6.43935,10.56613",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8060990828483: \"920ad9c8-d077-43b4-9f71-9f5d12aac169\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2280606
+        "gn:id":2280606,
+        "ovtr:id":"920ad9c8-d077-43b4-9f71-9f5d12aac169"
     },
     "wof:country":"CI",
     "wof:geomhash":"468316d73f3a8c8f9427c0813118dc77",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259817773,
-    "wof:lastmodified":1566643793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tinderime",
     "wof:parent_id":1108785027,
     "wof:placetype":"locality",

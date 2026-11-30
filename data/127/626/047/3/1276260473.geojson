@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.51863,9.6692,-6.47863,9.7092",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8386740191050: \"d6b0f892-82ef-48a6-b0a8-056a84b26bd4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2288715
+        "gn:id":2288715,
+        "ovtr:id":"d6b0f892-82ef-48a6-b0a8-056a84b26bd4"
     },
     "wof:country":"CI",
     "wof:geomhash":"4ea6f0d191a9b67bc5b3187800acb60a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276260473,
-    "wof:lastmodified":1566643022,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gbafono",
     "wof:parent_id":1108785027,
     "wof:placetype":"locality",
